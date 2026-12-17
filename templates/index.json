@@ -47,6 +47,91 @@
         "description_content": "<p><strong>THE SWEETEST WAY TO SEND A SMILE</strong></p><p>Beautifully hand-packed lolly hampers, gift boxes, lolly jars and personalised snack boxes, delivered Australia-wide. Perfect for birthdays, thank you gifts, corporate gifting and every special occasion.</p>"
       }
     },
+    "banners_hbKMG3": {
+      "type": "banners",
+      "blocks": {
+        "banner_item_Nkyc73": {
+          "type": "_banner-item",
+          "settings": {
+            "banner_url": "",
+            "banner_target": false,
+            "img_effect": "none",
+            "b_effect": "none",
+            "colors_by_block": false,
+            "color_scheme": "",
+            "gap_r": 20,
+            "gap_c": 20,
+            "content_position": "center",
+            "alignment": "center",
+            "gap_r_mb": 20,
+            "gap_c_mb": 20,
+            "content_position_mb": "center",
+            "alignment_mb": "center"
+          },
+          "blocks": {
+            "spacer_V6cVgj": {
+              "type": "spacer",
+              "settings": {
+                "direction": false,
+                "space_lg": 50,
+                "space_md": 50,
+                "space": 50
+              },
+              "blocks": {}
+            },
+            "banner-media": {
+              "type": "_media",
+              "static": true,
+              "settings": {
+                "source": "image",
+                "image": "shopify://shop_images/Unknown3.png",
+                "external_video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "spacer_V6cVgj"
+          ]
+        },
+        "banner-heading": {
+          "type": "section-heading",
+          "static": true,
+          "settings": {
+            "design_heading": "1",
+            "horizontal": false,
+            "alignment": "left",
+            "heading_gap": 15,
+            "margin_bottom": 30
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "banner_item_Nkyc73"
+      ],
+      "name": "t:sections.banner.name",
+      "settings": {
+        "image_height": "adapt_image",
+        "fixed_height": 400,
+        "image_height_mb": "adapt_image",
+        "fixed_height_mb": 300,
+        "space_items": "30px",
+        "space_items_tb": "15px",
+        "space_items_mb": "15px",
+        "col_dk": "1",
+        "col_tb": "1",
+        "col_mb": "1",
+        "scrollsnap": false,
+        "colors_by_section": false,
+        "color_scheme": "",
+        "background_opacity": 0,
+        "section_layout": "full_width",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_rate": 49
+      }
+    },
     "shipping_9pXycT": {
       "type": "shipping",
       "blocks": {
@@ -762,7 +847,7 @@
             "text_DgC3Nm": {
               "type": "text",
               "settings": {
-                "text": "<p>Welcome to Just a Little Sweeter-where every gift is made to brighten someone's day. </p><p>From our signature lolly hampers and jars to lolly snack boxes and pouches, each one is filled with care and joy. Whether it's celebrating life's big milestones or the everyday moments, our gifts bring people closer together. Because life's moments always taste better....just a little sweeter.</p>",
+                "text": "<p>Welcome to Just a Little Sweeter-where every gift is made to brighten someone's day.&nbsp;</p><p>From our signature lolly hampers and jars to lolly snack boxes and pouches, each one is filled with care and joy. Whether it's celebrating life's big milestones or the everyday moments, our gifts bring people closer together. Because life's moments always taste better....just a little sweeter.</p>",
                 "hidden_br_mobile": false,
                 "hidden_on_mobile": false,
                 "ffamily": "",
@@ -2810,6 +2895,7 @@
   },
   "order": [
     "new_hero_banner_W8ynUw",
+    "banners_hbKMG3",
     "shipping_9pXycT",
     "tabs_collection_zi8xin",
     "featured_collection_PXg6bb",
